@@ -80,7 +80,7 @@ Fitur: `LIMIT_BAL`, rata-rata tagihan, dan rata-rata pembayaran enam bulan, di-s
 
 ## 6. Contributors
 
-- NIM: (isi)
-- NIM: (isi)
-- NIM: (isi)
-- NIM: (isi)
+- NIM: 241572010024
+- NIM: 241572010008
+- NIM: 241572010001
+- NIM: 241572010005
