@@ -51,7 +51,7 @@ Accuracy ini sedikit di bawah tebakan "semua lancar" (0,779), tetapi tebakan itu
 
 ### Trade-off precision dan recall
 
-Nasabah gagal bayar yang terlewat rata-rata membawa tagihan sekitar NT$ 53 ribu, sedangkan salah menghubungi nasabah biayanya kira-kira satu panggilan telepon. Batas peluang bisa digeser sesuai kapasitas tim:
+Nasabah gagal bayar yang terlewat rata-rata membawa tagihan sekitar NT$ 53 ribu, sedangkan salah menghubungi nasabah biayanya kira-kira satu panggilan telepon. Batas peluang bisa digeser sesuai kapasitas tim. Angka di tabel ini dihitung lewat cross-validation di data latih, jadi sedikit berbeda dari hasil di data uji:
 
 | Batas | Recall | Precision | Nasabah dihubungi |
 | ---: | ---: | ---: | ---: |
